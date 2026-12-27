@@ -26,79 +26,79 @@
 <details open>
 <summary><b>🤖 AI & Automation</b></summary>
 
-![🦞 OpenClaw](https://img.shields.io/badge/%F0%9F%A6%9E%20OpenClaw-E4573D?style=flat)
-![✦ Codex](https://img.shields.io/badge/%E2%9C%A6%20Codex-1E3A8A?style=flat)
-![MCP](https://img.shields.io/badge/MCP-7C3AED?style=flat&logo=modelcontextprotocol&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-181818?style=flat&logo=cursor&logoColor=white)
-![Grok](https://img.shields.io/badge/Grok-000000?style=flat&logo=xai&logoColor=white)
-![NanoClaw](https://img.shields.io/badge/NanoClaw-0F766E?style=flat)
+![🦞 OpenClaw](assets/badges/openclaw.svg)
+![✦ Codex](assets/badges/codex.svg)
+![MCP](assets/badges/mcp.svg)
+![Cursor](assets/badges/cursor.svg)
+![Grok](assets/badges/grok.svg)
+![NanoClaw](assets/badges/nanoclaw.svg)
 
 </details>
 
 <details open>
 <summary><b>💻 Languages & Frontend</b></summary>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-DEA584?style=flat&logo=rust&logoColor=black)
-![Vue](https://img.shields.io/badge/Vue-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D)
-![Next](https://img.shields.io/badge/Next-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-0F172A?style=flat&logo=tailwindcss&logoColor=38BDF8)
+![JavaScript](assets/badges/javascript.svg)
+![TypeScript](assets/badges/typescript.svg)
+![Python](assets/badges/python.svg)
+![React](assets/badges/react.svg)
+![Go](assets/badges/go.svg)
+![Rust](assets/badges/rust.svg)
+![Vue](assets/badges/vue.svg)
+![Next](assets/badges/next.svg)
+![Astro](assets/badges/astro.svg)
+![Tailwind](assets/badges/tailwind.svg)
 
 </details>
 
 <details open>
 <summary><b>⚙️ Backend & Runtimes</b></summary>
 
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=nodedotjs&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-FBF0DF?style=flat&logo=bun&logoColor=black)
-[![Elysia](https://img.shields.io/badge/Elysia-8A63D2?style=flat)](https://elysiajs.com)
-![Hono](https://img.shields.io/badge/Hono-E36002?style=flat&logo=hono&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-202020?style=flat&logo=fastify&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat&logo=express&logoColor=white)
+![Node.js](assets/badges/node-js.svg)
+![Bun](assets/badges/bun.svg)
+[![Elysia](assets/badges/elysia.svg)](https://elysiajs.com)
+![Hono](assets/badges/hono.svg)
+![Fastify](assets/badges/fastify.svg)
+![Express.js](assets/badges/express-js.svg)
 
 </details>
 
 <details open>
 <summary><b>🗄️ Data & APIs</b></summary>
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=flat&logo=drizzle&logoColor=black)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
+![PostgreSQL](assets/badges/postgresql.svg)
+![MongoDB](assets/badges/mongodb.svg)
+![Redis](assets/badges/redis.svg)
+![Drizzle](assets/badges/drizzle.svg)
+![GraphQL](assets/badges/graphql.svg)
 
 </details>
 
 <details open>
 <summary><b>🧪 Testing & Quality</b></summary>
 
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat&logo=cypress&logoColor=69D3A7)
-![🎭 Playwright](https://img.shields.io/badge/%F0%9F%8E%AD%20Playwright-2EAD33?style=flat)
-[![Midscene](https://img.shields.io/badge/Midscene-6366F1?style=flat)](https://www.midscenejs.com/midscene-test/overview)
-![Vitest](https://img.shields.io/badge/Vitest-729B1B?style=flat&logo=vitest&logoColor=white)
-![k6](https://img.shields.io/badge/k6-7D64FF?style=flat&logo=k6&logoColor=white)
-![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=flat&logo=jasmine&logoColor=white)
-![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=flat&logo=cucumber&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Cypress](assets/badges/cypress.svg)
+![🎭 Playwright](assets/badges/playwright.svg)
+[![Midscene](assets/badges/midscene.svg)](https://www.midscenejs.com/midscene-test/overview)
+![Vitest](assets/badges/vitest.svg)
+![k6](assets/badges/k6.svg)
+![Jasmine](assets/badges/jasmine.svg)
+![Cucumber](assets/badges/cucumber.svg)
+![Postman](assets/badges/postman.svg)
 
 </details>
 
 <details open>
 <summary><b>🐳 DevOps & Observability</b></summary>
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
-![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat&logo=sentry&logoColor=white)
+![Docker](assets/badges/docker.svg)
+![Kubernetes](assets/badges/kubernetes.svg)
+![Linux](assets/badges/linux.svg)
+![GitHub Actions](assets/badges/github-actions.svg)
+![GitLab](assets/badges/gitlab.svg)
+![Jira](assets/badges/jira.svg)
+![Grafana](assets/badges/grafana.svg)
+![Sentry](assets/badges/sentry.svg)
 
 </details>
 
