@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="496" height="42" viewBox="0 0 496 42" role="img" aria-labelledby="name desc">
+<title id="name">BraveOps — server security</title>
+<desc id="desc">A decorative signal trace. Visit braveops.pro.</desc>
+<style>
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-200px)}}
+@keyframes follow{
+0%{transform:translateY(0px)}
+2.5%{transform:translateY(-1px)}
+4.5%{transform:translateY(1px)}
+6.5%{transform:translateY(-2px)}
+8%{transform:translateY(-1px)}
+10%{transform:translateY(-8px)}
+11.5%{transform:translateY(3px)}
+13.5%{transform:translateY(-3px)}
+16.5%{transform:translateY(0px)}
+19%{transform:translateY(-1px)}
+21.5%{transform:translateY(0px)}
+23.5%{transform:translateY(-4px)}
+25.5%{transform:translateY(-1px)}
+27%{transform:translateY(-2px)}
+29.5%{transform:translateY(-13px)}
+31%{transform:translateY(5px)}
+33%{transform:translateY(-7px)}
+35%{transform:translateY(1px)}
+37%{transform:translateY(-2px)}
+40%{transform:translateY(0px)}
+43.5%{transform:translateY(-1px)}
+45.5%{transform:translateY(1px)}
+47.5%{transform:translateY(-3px)}
+49%{transform:translateY(0px)}
+51%{transform:translateY(-6px)}
+53%{transform:translateY(0px)}
+55%{transform:translateY(-1px)}
+57.5%{transform:translateY(1px)}
+60%{transform:translateY(-3px)}
+61.5%{transform:translateY(-1px)}
+64%{transform:translateY(-10px)}
+65.5%{transform:translateY(3px)}
+67.5%{transform:translateY(-5px)}
+69.5%{transform:translateY(0px)}
+72.5%{transform:translateY(-2px)}
+75.5%{transform:translateY(0px)}
+78%{transform:translateY(-1px)}
+80.5%{transform:translateY(0px)}
+83%{transform:translateY(-5px)}
+84.5%{transform:translateY(-1px)}
+86.5%{transform:translateY(-2px)}
+88.5%{transform:translateY(-11px)}
+90%{transform:translateY(4px)}
+92%{transform:translateY(-4px)}
+94%{transform:translateY(0px)}
+96.5%{transform:translateY(-1px)}
+98.5%{transform:translateY(1px)}
+100%{transform:translateY(0px)}
+}
+@keyframes breathe{0%,100%{opacity:.42}50%{opacity:.95}}
+@media (prefers-reduced-motion:no-preference){
+.trace{animation:drift 10s linear infinite}
+.tip{animation:follow 10s cubic-bezier(0.33,0.12,0.67,0.88) infinite}
+.halo{animation:breathe 2.5s ease-in-out infinite}
+}
+</style>
+<defs>
+<clipPath id="scope"><rect x="-116" y="2" width="116" height="38"/></clipPath>
+<pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M.5 0V8M0 .5H8" stroke="#38cbef" stroke-opacity=".13" stroke-width=".55" fill="none"/></pattern>
+<linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="0" y2="38">
+<stop stop-color="#22ebff" stop-opacity=".46"/><stop offset=".55" stop-color="#00bbef" stop-opacity=".16"/><stop offset="1" stop-color="#0284c7" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="fade"><stop stop-color="#020617"/><stop offset=".3" stop-color="#020617" stop-opacity=".27"/><stop offset="1" stop-color="#020617" stop-opacity="0"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#30ffd0" stop-opacity=".75"/><stop offset=".4" stop-color="#18d7a2" stop-opacity=".32"/><stop offset="1" stop-color="#18d7a2" stop-opacity="0"/></radialGradient>
+<path id="signal" d="M-200 23C-198.35 22.88 -196.65 22.12 -195 22C-193.68 22.24 -192.32 23.76 -191 24C-189.68 23.64 -188.32 21.36 -187 21C-186.01 21.12 -184.99 21.88 -184 22C-182.68 21.16 -181.32 15.84 -180 15C-179.01 16.32 -177.99 24.68 -177 26C-175.68 25.28 -174.32 20.72 -173 20C-171.02 20.36 -168.98 22.64 -167 23C-165.35 22.88 -163.65 22.12 -162 22C-160.35 22.12 -158.65 22.88 -157 23C-155.68 22.52 -154.32 19.48 -153 19C-151.68 19.36 -150.32 21.64 -149 22C-148.01 21.88 -146.99 21.12 -146 21C-144.35 19.68 -142.65 11.32 -141 10C-140.01 12.16 -138.99 25.84 -138 28C-136.68 26.56 -135.32 17.44 -134 16C-132.68 16.96 -131.32 23.04 -130 24C-128.68 23.64 -127.32 21.36 -126 21C-124.02 21.24 -121.98 22.76 -120 23C-117.69 22.88 -115.31 22.12 -113 22C-111.68 22.24 -110.32 23.76 -109 24C-107.68 23.52 -106.32 20.48 -105 20C-104.01 20.36 -102.99 22.64 -102 23C-100.68 22.28 -99.32 17.72 -98 17C-96.68 17.72 -95.32 22.28 -94 23C-92.68 22.88 -91.32 22.12 -90 22C-88.35 22.24 -86.65 23.76 -85 24C-83.35 23.52 -81.65 20.48 -80 20C-79.01 20.24 -77.99 21.76 -77 22C-75.35 20.92 -73.65 14.08 -72 13C-71.01 14.56 -69.99 24.44 -69 26C-67.68 25.04 -66.32 18.96 -65 18C-63.68 18.6 -62.32 22.4 -61 23C-59.02 22.76 -56.98 21.24 -55 21C-53.02 21.24 -50.98 22.76 -49 23C-47.35 22.88 -45.65 22.12 -44 22C-42.35 22.12 -40.65 22.88 -39 23C-37.35 22.4 -35.65 18.6 -34 18C-33.01 18.48 -31.99 21.52 -31 22C-29.68 21.88 -28.32 21.12 -27 21C-25.68 19.92 -24.32 13.08 -23 12C-22.01 13.8 -20.99 25.2 -20 27C-18.68 26.04 -17.32 19.96 -16 19C-14.68 19.48 -13.32 22.52 -12 23C-10.35 22.88 -8.65 22.12 -7 22C-5.68 22.24 -4.32 23.76 -3 24C-2.01 23.88 -0.99 23.12 0 23C1.65 22.88 3.35 22.12 5 22C6.32 22.24 7.68 23.76 9 24C10.32 23.64 11.68 21.36 13 21C13.99 21.12 15.01 21.88 16 22C17.32 21.16 18.68 15.84 20 15C20.99 16.32 22.01 24.68 23 26C24.32 25.28 25.68 20.72 27 20C28.98 20.36 31.02 22.64 33 23C34.65 22.88 36.35 22.12 38 22C39.65 22.12 41.35 22.88 43 23C44.32 22.52 45.68 19.48 47 19C48.32 19.36 49.68 21.64 51 22C51.99 21.88 53.01 21.12 54 21C55.65 19.68 57.35 11.32 59 10C59.99 12.16 61.01 25.84 62 28C63.32 26.56 64.68 17.44 66 16C67.32 16.96 68.68 23.04 70 24C71.32 23.64 72.68 21.36 74 21C75.98 21.24 78.02 22.76 80 23C82.31 22.88 84.69 22.12 87 22C88.32 22.24 89.68 23.76 91 24C92.32 23.52 93.68 20.48 95 20C95.99 20.36 97.01 22.64 98 23C99.32 22.28 100.68 17.72 102 17C103.32 17.72 104.68 22.28 106 23C107.32 22.88 108.68 22.12 110 22C111.65 22.24 113.35 23.76 115 24C116.65 23.52 118.35 20.48 120 20C120.99 20.24 122.01 21.76 123 22C124.65 20.92 126.35 14.08 128 13C128.99 14.56 130.01 24.44 131 26C132.32 25.04 133.68 18.96 135 18C136.32 18.6 137.68 22.4 139 23C140.98 22.76 143.02 21.24 145 21C146.98 21.24 149.02 22.76 151 23C152.65 22.88 154.35 22.12 156 22C157.65 22.12 159.35 22.88 161 23C162.65 22.4 164.35 18.6 166 18C166.99 18.48 168.01 21.52 169 22C170.32 21.88 171.68 21.12 173 21C174.32 19.92 175.68 13.08 177 12C177.99 13.8 179.01 25.2 180 27C181.32 26.04 182.68 19.96 184 19C185.32 19.48 186.68 22.52 188 23C189.65 22.88 191.35 22.12 193 22C194.32 22.24 195.68 23.76 197 24C197.99 23.88 199.01 23.12 200 23"/>
+</defs>
+<rect x=".5" y=".5" width="495" height="41" fill="#020617" stroke="#15405a"/><rect x="8" y="7" width="28" height="28" rx="6" fill="#082637"/><g transform="translate(12 11) scale(0.8333333333333334)" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></g><text x="43" y="26.5" fill="#f1f5f9" font-family="Arial,sans-serif" font-weight="bold" font-size="16" letter-spacing="-.5">BraveOps<tspan fill="#22d3ee">.</tspan></text><path stroke="#263c54" d="M128 12V30"/><text x="140" y="24.5" fill="#cedaea" font-family="Verdana,sans-serif" font-size="9" letter-spacing="1">SERVER SECURITY</text>
+<g transform="translate(370 0)">
+<rect x="-116" y="3" width="116" height="36" fill="url(#grid)"/>
+<g clip-path="url(#scope)">
+<g class="trace">
+<path d="M-200 23C-198.35 22.88 -196.65 22.12 -195 22C-193.68 22.24 -192.32 23.76 -191 24C-189.68 23.64 -188.32 21.36 -187 21C-186.01 21.12 -184.99 21.88 -184 22C-182.68 21.16 -181.32 15.84 -180 15C-179.01 16.32 -177.99 24.68 -177 26C-175.68 25.28 -174.32 20.72 -173 20C-171.02 20.36 -168.98 22.64 -167 23C-165.35 22.88 -163.65 22.12 -162 22C-160.35 22.12 -158.65 22.88 -157 23C-155.68 22.52 -154.32 19.48 -153 19C-151.68 19.36 -150.32 21.64 -149 22C-148.01 21.88 -146.99 21.12 -146 21C-144.35 19.68 -142.65 11.32 -141 10C-140.01 12.16 -138.99 25.84 -138 28C-136.68 26.56 -135.32 17.44 -134 16C-132.68 16.96 -131.32 23.04 -130 24C-128.68 23.64 -127.32 21.36 -126 21C-124.02 21.24 -121.98 22.76 -120 23C-117.69 22.88 -115.31 22.12 -113 22C-111.68 22.24 -110.32 23.76 -109 24C-107.68 23.52 -106.32 20.48 -105 20C-104.01 20.36 -102.99 22.64 -102 23C-100.68 22.28 -99.32 17.72 -98 17C-96.68 17.72 -95.32 22.28 -94 23C-92.68 22.88 -91.32 22.12 -90 22C-88.35 22.24 -86.65 23.76 -85 24C-83.35 23.52 -81.65 20.48 -80 20C-79.01 20.24 -77.99 21.76 -77 22C-75.35 20.92 -73.65 14.08 -72 13C-71.01 14.56 -69.99 24.44 -69 26C-67.68 25.04 -66.32 18.96 -65 18C-63.68 18.6 -62.32 22.4 -61 23C-59.02 22.76 -56.98 21.24 -55 21C-53.02 21.24 -50.98 22.76 -49 23C-47.35 22.88 -45.65 22.12 -44 22C-42.35 22.12 -40.65 22.88 -39 23C-37.35 22.4 -35.65 18.6 -34 18C-33.01 18.48 -31.99 21.52 -31 22C-29.68 21.88 -28.32 21.12 -27 21C-25.68 19.92 -24.32 13.08 -23 12C-22.01 13.8 -20.99 25.2 -20 27C-18.68 26.04 -17.32 19.96 -16 19C-14.68 19.48 -13.32 22.52 -12 23C-10.35 22.88 -8.65 22.12 -7 22C-5.68 22.24 -4.32 23.76 -3 24C-2.01 23.88 -0.99 23.12 0 23C1.65 22.88 3.35 22.12 5 22C6.32 22.24 7.68 23.76 9 24C10.32 23.64 11.68 21.36 13 21C13.99 21.12 15.01 21.88 16 22C17.32 21.16 18.68 15.84 20 15C20.99 16.32 22.01 24.68 23 26C24.32 25.28 25.68 20.72 27 20C28.98 20.36 31.02 22.64 33 23C34.65 22.88 36.35 22.12 38 22C39.65 22.12 41.35 22.88 43 23C44.32 22.52 45.68 19.48 47 19C48.32 19.36 49.68 21.64 51 22C51.99 21.88 53.01 21.12 54 21C55.65 19.68 57.35 11.32 59 10C59.99 12.16 61.01 25.84 62 28C63.32 26.56 64.68 17.44 66 16C67.32 16.96 68.68 23.04 70 24C71.32 23.64 72.68 21.36 74 21C75.98 21.24 78.02 22.76 80 23C82.31 22.88 84.69 22.12 87 22C88.32 22.24 89.68 23.76 91 24C92.32 23.52 93.68 20.48 95 20C95.99 20.36 97.01 22.64 98 23C99.32 22.28 100.68 17.72 102 17C103.32 17.72 104.68 22.28 106 23C107.32 22.88 108.68 22.12 110 22C111.65 22.24 113.35 23.76 115 24C116.65 23.52 118.35 20.48 120 20C120.99 20.24 122.01 21.76 123 22C124.65 20.92 126.35 14.08 128 13C128.99 14.56 130.01 24.44 131 26C132.32 25.04 133.68 18.96 135 18C136.32 18.6 137.68 22.4 139 23C140.98 22.76 143.02 21.24 145 21C146.98 21.24 149.02 22.76 151 23C152.65 22.88 154.35 22.12 156 22C157.65 22.12 159.35 22.88 161 23C162.65 22.4 164.35 18.6 166 18C166.99 18.48 168.01 21.52 169 22C170.32 21.88 171.68 21.12 173 21C174.32 19.92 175.68 13.08 177 12C177.99 13.8 179.01 25.2 180 27C181.32 26.04 182.68 19.96 184 19C185.32 19.48 186.68 22.52 188 23C189.65 22.88 191.35 22.12 193 22C194.32 22.24 195.68 23.76 197 24C197.99 23.88 199.01 23.12 200 23V40H-200Z" fill="url(#shade)"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<use xlink:href="#signal" stroke="#00caff" stroke-opacity=".065" stroke-width="5"/>
+<use xlink:href="#signal" stroke="#00d5ff" stroke-opacity=".16" stroke-width="2.6"/>
+<use xlink:href="#signal" stroke="#27ddf7" stroke-width="1.35"/>
+</g>
+</g>
+</g>
+<rect x="-116" y="2" width="116" height="38" fill="url(#fade)"/>
+<g class="tip">
+<circle class="halo" cy="23" r="8" fill="url(#light)"/>
+<circle cy="23" r="2.35" fill="#24edb6" stroke="#073b43" stroke-width=".55"/>
+<circle cy="23" r=".95" fill="#bcffee"/>
+</g>
+</g>
+<text x="388" y="25" font-size="12" font-weight="bold" font-family="Arial,sans-serif" fill="#22d3ee">braveops.pro</text><path d="M471 25L479 17M472 17H479V24" stroke="#22d3ee" stroke-width="1.6" fill="none"/></svg>

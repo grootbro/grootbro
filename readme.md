@@ -6,6 +6,7 @@
 
 [![Portfolio](assets/badges/portfolio.svg)](https://ravefox.dev/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=portfolio)
 [![AppNative](assets/badges/appnative.svg)](https://appnative.pro/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=header)  
+[![BraveOps — server security](assets/badges/braveops.svg)](https://braveops.pro/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=header)<br>
 [![Email](assets/badges/email.svg)](mailto:vadim@ravefox.dev)
 [![Telegram](assets/badges/telegram.svg)](https://t.me/ravefox)
 [![It's a Plan](assets/badges/itsaplan.svg)](https://github.com/croffasia/itsaplan)
