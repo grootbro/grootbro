@@ -1,6 +1,6 @@
 # Hi there! 👋 I'm Groot bro
 
-> **CTO at GoodCamp · Founder of MindForest · Builder of Ravefox**
+> **Product Development · Architecture & Engineering · AI & Automation**
 
 <div align="center">
 
