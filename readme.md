@@ -1,6 +1,6 @@
-# Hi there! 👋 I'm Groot
+# Hi there! 👋 I'm Groot bro
 
-> **Product Development · Architecture & Engineering · AI & Automation**
+> **CTO at GoodCamp · Founder of MindForest · Builder of Ravefox**
 
 <div align="center">
 
@@ -14,12 +14,17 @@
 
 ## 🚀 About Me
 
-🏗️ I'm the CTO at **[#sekta](https://sektaschool.ru/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=intro)** — technical strategy, platform architecture and product delivery.  
-🌳 Founder of **[MindForest](https://mindforest.us/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=intro)** — the parent company and foundation for my products and development projects.  
-🌱 Building my own products through **[Ravefox](https://ravefox.dev/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=intro)** — web apps, mobile experiences, APIs and integrations.  
-🤖 Working with **AI agents, OpenClaw, Codex and MCP** to automate real workflows.  
-🧪 **20+ years in software development**, with a strong background in **QA engineering and team leadership**.  
-📍 Based in **Thailand**. Good music, regular training, a disciplined yoga practice, and a habit of finding my way back to the ocean.
+🏕️ **CTO at [GoodCamp](https://goodcamp.co/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=intro)** — bringing sports, community and technology together. Building the digital side of a seaside sports camp, leading engineering and still getting my hands dirty with code.
+
+🌳 **Founder of [MindForest](https://mindforest.us/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=intro)** — the company behind my products, experiments and independent ventures.
+
+🦊 **Building [Ravefox](https://ravefox.dev/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=intro)** — my personal playground for web, mobile, infrastructure and AI-powered products.
+
+🤖 Exploring the intersection of **AI agents, OpenClaw, Codex and MCP**. I love making software that does the boring work for us.
+
+🧪 **20+ years in software development.** Started in QA, grew into engineering leadership, never stopped building.
+
+🌏 Based in **Thailand**. Somewhere between shipping products, making music, practicing yoga and finding my way back to the ocean.
 
 ## 🛠️ Tech Stack
 
@@ -117,21 +122,20 @@ Engineering processes, team leadership, release management and reliable producti
 
 | Project | What I work on |
 | :--- | :--- |
-| 🌳&nbsp;**[mindforest](https://mindforest.us/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=selected_work)** | Founder — the parent company behind my own products and development projects. |
-| 🏗️&nbsp;**[#sekta](https://sektaschool.ru/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=selected_work)** | CTO — technical strategy, architecture and delivery for a health and fitness education platform. |
-| 🦊&nbsp;**[ravefox](https://ravefox.dev/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=selected_work)** | My personal platform: accounts, commerce, integrations and online radio. |
-| 🔬&nbsp;**[lab](https://lab.ravefox.dev/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=selected_work)** | Web products, AI assistants and conversational project intake. |
-| 📱&nbsp;**[appnative](https://appnative.pro/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=selected_work)** | Websites, AI assistants and customer workflows. |
-| 🧘&nbsp;**[fysm](https://fysm.asia/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=selected_work)** | A yoga platform with retreats, digital programmes and booking experiences. |
+| 🏕️&nbsp;**[GoodCamp](https://goodcamp.co/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=selected_work)** | CTO — a seaside sports camp and its digital ecosystem. |
+| 🌳&nbsp;**[MindForest](https://mindforest.us/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=selected_work)** | Founder — the company behind my independent products and ventures. |
+| 🦊&nbsp;**[Ravefox](https://ravefox.dev/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=selected_work)** | My personal ecosystem of digital products, services and online radio. |
+| 🔬&nbsp;**[Lab](https://lab.ravefox.dev/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=selected_work)** | Experimental products, AI assistants and developer tools. |
+| 📱&nbsp;**[AppNative](https://appnative.pro/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=selected_work)** | Websites, AI assistants and customer workflows. |
+| 🧘&nbsp;**[FYSM](https://fysm.asia/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=selected_work)** | A yoga platform with retreats, digital programmes and booking experiences. |
 
-<details>
-<summary><b>🧭 Earlier Experience</b></summary>
+## 🧭 Earlier Experience
 
-I've worked across travel, fintech, music streaming and digital products, including **OneTwoTrip, Arival, Zvuk and Kaspersky**. My roles have covered hands-on QA, team leadership and release management.
+Previously **CTO at [#sekta](https://sektaschool.ru/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=earlier_experience)**, where I led technical strategy, platform architecture and engineering for a health and fitness education platform.
 
-That background shapes how I build today: clear behaviour, thoughtful edge cases and care for what happens after release.
+Before that, I worked across travel, fintech, music streaming and cybersecurity at **OneTwoTrip, Arival, Zvuk and Kaspersky**.
 
-</details>
+I still think like a QA engineer. Especially on Fridays before a release.
 
 ## 🌱 Open Source
 
