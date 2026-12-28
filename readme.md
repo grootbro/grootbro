@@ -14,7 +14,7 @@
 
 ## 🚀 About Me
 
-🏕️ **CTO at [GoodCamp](https://goodcamp.co/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=intro)** — bringing sports, community and technology together. Building the digital side of a seaside sports camp, leading engineering and still getting my hands dirty with code.
+🏕️ **CTO at [GoodCamp](https://goodcamp.co/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=intro)** — leading engineering where IT, sports and community come together.
 
 🌳 **Founder of [MindForest](https://mindforest.us/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=intro)** — the company behind my products, experiments and independent ventures.
 
