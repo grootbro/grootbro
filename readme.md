@@ -129,13 +129,16 @@ Engineering processes, team leadership, release management and reliable producti
 | 📱&nbsp;**[AppNative](https://appnative.pro/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=selected_work)** | Websites, AI assistants and customer workflows. |
 | 🧘&nbsp;**[FYSM](https://fysm.asia/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=selected_work)** | A yoga platform with retreats, digital programmes and booking experiences. |
 
-## 🧭 Earlier Experience
+<details>
+<summary><b>🧭 Earlier Experience</b></summary>
 
 Previously **CTO at [#sekta](https://sektaschool.ru/?utm_source=github&utm_medium=profile&utm_campaign=grootbro&utm_content=earlier_experience)**, where I led technical strategy, platform architecture and engineering for a health and fitness education platform.
 
 Before that, I worked across travel, fintech, music streaming and cybersecurity at **OneTwoTrip, Arival, Zvuk and Kaspersky**.
 
 I still think like a QA engineer. Especially on Fridays before a release.
+
+</details>
 
 ## 🌱 Open Source
 
