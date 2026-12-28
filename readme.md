@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Groot bro
+# Hi there! 👋 I'm Groot
 
 > **Product Development · Architecture & Engineering · AI & Automation**
 
